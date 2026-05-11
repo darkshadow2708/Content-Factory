@@ -112,8 +112,8 @@ Valid values:
 ### 1. Install
 
 ```bash
-git clone <this-repo>
-cd content-factory
+git clone git@github.com:darkshadow2708/Content-Factory.git
+cd Content-Factory
 make install                    # creates .venv, installs deps
 make bootstrap                  # downloads static ffmpeg+ffprobe into .bin/ (skip if you already have ffmpeg on PATH)
 cp .env.example .env            # then edit .env
@@ -266,7 +266,7 @@ content-factory analyze --instagram-id 17841405822304914
 ### Repo layout
 
 ```
-content-factory/
+content-factory/                  # local clone dir (default: Content-Factory)
 ├── src/content_factory/
 │   ├── main.py                # Typer CLI: run / analyze
 │   ├── graph.py               # LangGraph wiring (nodes + edges)
